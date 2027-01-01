@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "PeekIDE",
+    "description": "在网页里看改动、提交代码、编辑文件、运行和调试服务器上的项目。",
+    "detail": "docs/DETAIL.zh-CN.md"
+  }
+}

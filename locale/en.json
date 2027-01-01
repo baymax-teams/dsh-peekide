@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "PeekIDE",
+    "description": "Review changes, commit, edit, run and debug the projects on the DSH host.",
+    "detail": "docs/DETAIL.md"
+  }
+}

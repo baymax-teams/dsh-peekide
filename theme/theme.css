@@ -1,0 +1,180 @@
+/*
+ * PeekIDE in the look of DSH: its variables take the values of DSH's. Layout, density and behaviour stay PeekIDE's.
+ * In force only while PeekIDE's theme is "same as DSH" (data-host-theme); its own dark and light stay available.
+ * The selector outranks both blocks of PeekIDE's tokens.css. File states, syntax and graph colours are kept: they carry meaning.
+ */
+:root[data-host-theme][data-theme] {
+  --line: var(--dsw-alias-border-l2);
+  --paper: var(--dsw-alias-bg-base);
+  --shade: var(--dsw-specific-sidebar-fill);
+  --blue: var(--dsw-alias-state-business-primary);
+
+  /* shape */
+  --font-ui: var(--around-font);
+  --radius-island: var(--dsw-radius-md);
+  --radius-popup: var(--dsw-radius-md);
+  --radius-control: var(--dsw-radius-sm);
+  --radius-toolbar-button: var(--dsw-radius-sm);
+  --radius-row: var(--dsw-radius-sm);
+  --radius-dialog: var(--dsw-radius-xl);
+  --focus-width: 2px;
+  --shadow-island: 0 0 0 .5px var(--dsw-alias-border-l3);
+  --shadow-control: none;
+  --shadow-primary: none;
+  --shadow-popup: var(--dsw-elevation-prominent);
+  --shadow-dialog: var(--dsw-elevation-prominent);
+  --scrim: var(--dsw-alias-bg-mask-1);
+  --scrollbar: var(--dsw-alias-scrollbar-bg-l2);
+  --scrollbar-hover: var(--dsw-alias-scrollbar-hover-l2);
+  --ed-scrollbar: var(--dsw-alias-scrollbar-bg-l2);
+  --ed-scrollbar-hover: var(--dsw-alias-scrollbar-hover-l2);
+
+  /* frame and panels */
+  --bg-window: var(--shade);
+  --bg-toolbar: var(--shade);
+  --bg-island: var(--paper);
+  --bg-panel: var(--dsw-alias-bg-layer-2);
+  --border: var(--line);
+  --border-contrast: var(--dsw-alias-border-l3);
+  --border-toolwindow-header: var(--dsw-alias-border-l1);
+  --divider: var(--line);
+  --separator: var(--line);
+  --toolbar-separator: var(--line);
+  --titlebar-btn-hover: var(--dsw-alias-interactive-bg-hover);
+  --statusbar-hover: var(--dsw-alias-interactive-bg-hover);
+  --statusbar-fg: var(--dsw-alias-label-tertiary);
+  --stripe-btn-hover: var(--dsw-alias-interactive-bg-hover);
+  --stripe-btn-selected: var(--dsw-alias-interactive-bg-hover-accent);
+  --icon-on-selection: none;
+  --welcome-side-bg: var(--shade);
+  --welcome-bg: var(--paper);
+  --welcome-sep: var(--line);
+  --welcome-row-sel: var(--dsw-alias-appearance-selected-fill);
+  --welcome-row-hover: var(--dsw-alias-interactive-bg-hover);
+
+  /* text */
+  --fg: var(--dsw-alias-label-primary);
+  --fg-muted: var(--dsw-alias-label-secondary);
+  --fg-secondary: var(--dsw-alias-label-tertiary);
+  --fg-shortcut: var(--dsw-alias-label-tertiary);
+  --fg-disabled: var(--dsw-alias-label-caption);
+  --fg-error: var(--dsw-alias-state-error-primary);
+  --fg-warning: var(--dsw-alias-state-warn-label);
+  --link: var(--dsw-alias-link);
+
+  /* rows */
+  --sel: var(--dsw-alias-appearance-selected-fill);
+  --sel-fg: var(--dsw-alias-label-primary);
+  --sel-inactive: var(--dsw-alias-interactive-bg-hover-solid);
+  --hover-row: var(--dsw-alias-interactive-bg-hover);
+  --log-hover: var(--dsw-alias-interactive-bg-hover);
+  --drop-border: var(--blue);
+  --drop-row: color-mix(in srgb, var(--blue) 18%, transparent);
+  --log-current-branch-row: color-mix(in srgb, var(--blue) 7%, var(--paper));
+  --filehistory-branch-row: color-mix(in srgb, var(--blue) 7%, var(--paper));
+
+  /* buttons */
+  --btn-bg: var(--dsw-alias-button-elevated-fill);
+  --btn-border: var(--dsw-alias-border-l4);
+  --btn-fg: var(--dsw-alias-label-primary);
+  --btn-border-disabled: var(--dsw-alias-border-l2);
+  --btn-fg-disabled: var(--dsw-alias-label-caption);
+  --btn-hover-bg: var(--dsw-alias-interactive-bg-hover-solid);
+  --btn-primary-bg: var(--dsw-alias-button-primary-fill);
+  --btn-primary-hover-bg: var(--dsw-alias-button-primary-hover);
+  --btn-primary-border: transparent;
+  --btn-primary-fg: var(--dsw-alias-label-primary-foreground);
+  --btn-primary-split: color-mix(in srgb, var(--dsw-alias-label-primary-foreground) 24%, transparent);
+  --btn-focus-inner: var(--blue);
+  --focus-ring: color-mix(in srgb, var(--blue) 45%, transparent);
+  --action-focus: var(--blue);
+  --action-hover: var(--dsw-alias-interactive-bg-hover);
+  --action-pressed: var(--dsw-alias-interactive-bg-active);
+
+  /* fields */
+  --input-bg: var(--dsw-alias-bg-layer-1);
+  --input-border: var(--dsw-alias-border-l4);
+  --input-bg-disabled: var(--dsw-alias-bg-module-platform);
+  --input-border-focus: var(--blue);
+  --input-border-disabled: var(--dsw-alias-border-l2);
+  --combo-bg: var(--dsw-alias-bg-layer-1);
+  --combo-arrow: var(--dsw-alias-label-tertiary);
+  --search-option-on: var(--dsw-alias-appearance-selected-fill);
+  --search-option-hover: var(--dsw-alias-interactive-bg-hover);
+
+  /* tabs */
+  --tab-sel-bg: var(--dsw-alias-appearance-selected-fill);
+  --tab-sel-bg-inactive: var(--dsw-alias-interactive-bg-hover-solid);
+  --tab-hover: var(--dsw-alias-interactive-bg-hover);
+  --tab-row-line: var(--dsw-alias-border-l1);
+
+  /* menus, tooltips, notes */
+  --popup-bg: var(--dsw-alias-bg-layer-2);
+  --material-popup: var(--dsw-alias-bg-layer-2);
+  --popup-border: var(--dsw-alias-border-l1);
+  --menu-border: var(--dsw-alias-border-l1);
+  --popup-separator: var(--line);
+  --menu-separator: var(--line);
+  --popup-separator-fg: var(--dsw-alias-label-tertiary);
+  --popup-ad-fg: var(--dsw-alias-label-tertiary);
+  --popup-ad-bg: var(--shade);
+  --menu-sel: var(--dsw-alias-interactive-bg-hover);
+  --menu-sel-fg: var(--dsw-alias-label-primary);
+  --menu-fg-disabled: var(--dsw-alias-label-caption);
+  --tooltip-bg: var(--dsw-alias-tooltip-bg);
+  --material-tooltip: var(--dsw-alias-tooltip-bg);
+  --tooltip-fg: var(--dsw-alias-tooltip-label);
+  --tooltip-info: color-mix(in srgb, var(--dsw-alias-tooltip-label) 75%, transparent);
+  --tooltip-shortcut: color-mix(in srgb, var(--dsw-alias-tooltip-label) 65%, transparent);
+  --tooltip-border: transparent;
+  --noti-bg: var(--dsw-alias-bg-layer-2);
+  --noti-border: var(--dsw-alias-border-l2);
+  --noti-fg: var(--dsw-alias-label-primary);
+  --noti-more-bg: var(--shade);
+  --banner-info-bg: var(--dsw-alias-state-business-tertiary);
+  --banner-info-border: transparent;
+  --banner-ok-bg: var(--dsw-alias-state-success-tertiary);
+  --banner-ok-border: transparent;
+  --banner-warn-bg: var(--dsw-alias-state-warn-tertiary);
+  --banner-warn-border: transparent;
+  --banner-err-bg: color-mix(in srgb, var(--dsw-alias-state-error-primary) 10%, var(--paper));
+  --banner-err-border: transparent;
+  --vtip-err-bg: color-mix(in srgb, var(--dsw-alias-state-error-primary) 12%, var(--dsw-alias-bg-layer-2));
+  --vtip-err-border: transparent;
+  --vtip-warn-bg: var(--dsw-alias-state-warn-tertiary);
+  --vtip-warn-border: transparent;
+  --progress: var(--blue);
+  --progress-track: var(--dsw-alias-bg-skeleton);
+  --progress-ind-start: color-mix(in srgb, var(--blue) 35%, transparent);
+  --progress-ind-end: var(--blue);
+  --tag-label-bg: var(--dsw-alias-bg-module-platform);
+  --tag-label-fg: var(--dsw-alias-label-secondary);
+
+  /* editor and comparison */
+  --ed-text-bg: var(--paper);
+  --ed-caret: var(--dsw-alias-label-primary);
+  --ed-caret-row: color-mix(in srgb, var(--dsw-alias-label-primary) 4%, var(--paper));
+  --ed-lineno: var(--dsw-alias-label-caption);
+  --ed-lineno-active: var(--dsw-alias-label-secondary);
+  --ed-indent: var(--dsw-alias-border-l2);
+  --ed-right-margin: var(--dsw-alias-border-l2);
+  --diff-ins-weak: var(--dsw-alias-file-diff-added-bg);
+  --diff-ins: color-mix(in srgb, var(--dsw-alias-file-diff-added-marker) 24%, var(--paper));
+  --diff-ins-stripe: color-mix(in srgb, var(--dsw-alias-file-diff-added-marker) 60%, var(--paper));
+  --diff-del-weak: var(--dsw-alias-file-diff-deleted-bg);
+  --diff-del: color-mix(in srgb, var(--dsw-alias-file-diff-deleted-marker) 22%, var(--paper));
+  --diff-del-stripe: color-mix(in srgb, var(--dsw-alias-file-diff-deleted-marker) 55%, var(--paper));
+  --diff-mod-weak: color-mix(in srgb, var(--blue) 9%, var(--paper));
+  --diff-mod: color-mix(in srgb, var(--blue) 24%, var(--paper));
+  --diff-mod-stripe: color-mix(in srgb, var(--blue) 55%, var(--paper));
+  --diff-separator-bg: var(--dsw-alias-bg-module-platform);
+}
+
+/* The dark primary button of DSH is white, so what stands on it is dark. */
+:root[data-host-theme][data-theme='light'] { --icon-on-primary: brightness(0) invert(1); }
+:root[data-host-theme][data-theme='dark'] { --icon-on-primary: brightness(0); }
+/* Ticked boxes are drawn in blue and white: turned into DSH's black and white, the other way round in the dark. */
+:root[data-host-theme][data-theme='light'] .icon:is([data-icon^='checkBoxSelected'], [data-icon^='checkBoxIndeterminate'], [data-icon^='radioSelected']) { filter: grayscale(1) contrast(8); }
+:root[data-host-theme][data-theme='dark'] .icon:is([data-icon^='checkBoxSelected'], [data-icon^='checkBoxIndeterminate'], [data-icon^='radioSelected']) { filter: grayscale(1) contrast(8) invert(1); }
+/* These stand on colours of their own and stay white. */
+:root[data-host-theme] .avatar { color: #fff; }

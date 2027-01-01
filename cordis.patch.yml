@@ -1,0 +1,11 @@
+# PeekIDE in DSH. It works without any setting.
+#
+# config:
+#   path:           # folders to look for programs in first (python, go, cargo …)
+#     - /opt/tools/bin
+#   env:            # more environment variables for the backend and the programs it runs, for example a package mirror
+#     PIP_INDEX_URL: https://mirrors.example/pypi/simple
+#   dataDir: /path  # where PeekIDE keeps its settings; $DSH_HOME/peekide by default
+- insert:
+    - id: dsh-peekide
+      name: '@baymax-teams/dsh-peekide'

@@ -1,0 +1,5 @@
+/app/
+/bin/
+/upstream/
+node_modules/
+*.tgz

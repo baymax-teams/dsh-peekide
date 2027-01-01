@@ -1,0 +1,77 @@
+{
+  "name": "@baymax-teams/dsh-peekide",
+  "version": "0.7.5",
+  "type": "module",
+  "description": "PeekIDE inside the DSH web page: Git, a light editor, run and debug for the projects on the DSH host.",
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "peekide",
+    "ide",
+    "editor",
+    "git",
+    "diff",
+    "code-review",
+    "debugger"
+  ],
+  "license": "Apache-2.0",
+  "author": "ItBayMax",
+  "homepage": "https://github.com/baymax-teams/dsh-peekide#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/baymax-teams/dsh-peekide.git"
+  },
+  "bugs": "https://github.com/baymax-teams/dsh-peekide/issues",
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "bin",
+    "app",
+    "theme",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "icon.svg",
+    "docs",
+    "licenses",
+    "LICENSE",
+    "NOTICE",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "os": [
+    "linux",
+    "darwin",
+    "win32"
+  ],
+  "cpu": [
+    "x64",
+    "arm64"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.5 <0.5.0-0",
+    "node": ">=20.19"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  }
+}
